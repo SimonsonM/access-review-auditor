@@ -1,0 +1,29 @@
+# Access review policy. Tune per organization.
+
+# Accounts with no login in this many days are flagged as dormant.
+dormant_days = 90
+
+# Departments approved to hold privileged access. Privilege anywhere else is flagged.
+privileged_departments = ["IT", "Security"]
+
+# Service accounts must still map to an accountable owner in the HR roster.
+service_account_owners_required = true
+
+# Segregation-of-duties rules. Evaluated per person, across all their accounts and systems.
+[[sod]]
+name = "Vendor creation vs. payment release"
+left = "AP Clerk - Create Vendor"
+right = "AP Approver - Release Payment"
+severity = "high"
+
+[[sod]]
+name = "Journal entry create vs. approve"
+left = "GL - Create Journal Entry"
+right = "GL - Approve Journal Entry"
+severity = "high"
+
+[[sod]]
+name = "IAM admin can erase the audit trail"
+left = "IAMFullAccess"
+right = "CloudTrail - Delete Trail"
+severity = "critical"

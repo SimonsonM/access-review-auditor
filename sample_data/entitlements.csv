@@ -1,0 +1,217 @@
+account_id,entitlement
+A00001,Domain Users
+A00002,Okta User
+A00003,AR - Apply Payment
+A00003,NetSuite Administrator
+A00004,Domain Users
+A00005,Okta User
+A00006,AP Clerk - Create Vendor
+A00007,File Share - Dept
+A00008,Okta User
+A00008,Okta Super Admin
+A00009,ReadOnlyAccess
+A00010,Member
+A00010,Org Owner
+A00011,VPN Users
+A00012,Okta User
+A00013,Report Builder
+A00014,File Share - Dept
+A00015,Okta User
+A00016,Sales User
+A00017,VPN Users
+A00018,Okta User
+A00019,ReadOnlyAccess
+A00020,Member
+A00021,File Share - Dept
+A00022,Okta User
+A00022,Okta Super Admin
+A00023,DeveloperAccess
+A00024,Member
+A00025,File Share - Dept
+A00026,Okta User
+A00027,File Share - Dept
+A00028,Okta User
+A00029,Sales User
+A00029,System Administrator
+A00030,VPN Users
+A00031,Okta User
+A00032,GL - Approve Journal Entry
+A00033,Domain Users
+A00034,Okta User
+A00035,VPN Users
+A00036,Okta User
+A00037,GL - Approve Journal Entry
+A00038,File Share - Dept
+A00039,Okta User
+A00040,DeveloperAccess
+A00041,Member
+A00042,VPN Users
+A00043,Okta User
+A00044,Report Builder
+A00045,Domain Users
+A00046,Okta User
+A00047,DeveloperAccess
+A00048,Member
+A00049,VPN Users
+A00050,Okta User
+A00051,AP Clerk - Create Vendor
+A00052,File Share - Dept
+A00053,Okta User
+A00054,File Share - Dept
+A00055,Okta User
+A00056,Sales User
+A00057,Domain Users
+A00058,Okta User
+A00059,AR - Apply Payment
+A00060,VPN Users
+A00061,Okta User
+A00061,Okta Super Admin
+A00062,DeveloperAccess
+A00062,CloudTrail - Delete Trail
+A00063,Domain Users
+A00064,Okta User
+A00065,Report Builder
+A00066,File Share - Dept
+A00067,Okta User
+A00068,AP Approver - Release Payment
+A00069,Domain Users
+A00070,Okta User
+A00071,GL - Approve Journal Entry
+A00071,GL - Create Journal Entry
+A00072,VPN Users
+A00073,Okta User
+A00074,AP Clerk - Create Vendor
+A00075,VPN Users
+A00076,Okta User
+A00077,Report Builder
+A00078,VPN Users
+A00079,Okta User
+A00080,File Share - Dept
+A00081,Okta User
+A00082,AR - Apply Payment
+A00083,VPN Users
+A00084,Okta User
+A00085,File Share - Dept
+A00086,Okta User
+A00087,Report Builder
+A00088,VPN Users
+A00089,Okta User
+A00090,Domain Users
+A00091,Okta User
+A00092,AR - Apply Payment
+A00093,VPN Users
+A00094,Okta User
+A00095,ReadOnlyAccess
+A00096,Member
+A00097,File Share - Dept
+A00098,Okta User
+A00099,DeveloperAccess
+A00100,VPN Users
+A00101,Okta User
+A00101,Okta Super Admin
+A00102,ReadOnlyAccess
+A00103,VPN Users
+A00104,Okta User
+A00105,GL - Create Journal Entry
+A00106,VPN Users
+A00107,Okta User
+A00107,Okta Super Admin
+A00108,ReadOnlyAccess
+A00109,Member
+A00110,Domain Users
+A00111,Okta User
+A00112,Report Builder
+A00113,File Share - Dept
+A00114,Okta User
+A00115,AR - Apply Payment
+A00116,File Share - Dept
+A00117,Okta User
+A00118,VPN Users
+A00118,Domain Admins
+A00119,Okta User
+A00120,DeveloperAccess
+A00121,File Share - Dept
+A00122,Okta User
+A00123,VPN Users
+A00124,Okta User
+A00125,DeveloperAccess
+A00126,Member
+A00127,File Share - Dept
+A00128,Okta User
+A00129,DeveloperAccess
+A00129,AdministratorAccess
+A00130,Member
+A00131,VPN Users
+A00132,Okta User
+A00132,Okta Super Admin
+A00133,DeveloperAccess
+A00133,AdministratorAccess
+A00134,File Share - Dept
+A00135,Okta User
+A00136,ReadOnlyAccess
+A00137,VPN Users
+A00138,Okta User
+A00139,File Share - Dept
+A00140,Okta User
+A00141,File Share - Dept
+A00142,Okta User
+A00143,ReadOnlyAccess
+A00143,IAMFullAccess
+A00144,File Share - Dept
+A00144,Domain Admins
+A00145,Okta User
+A00146,ReadOnlyAccess
+A00146,IAMFullAccess
+A00147,Member
+A00148,Domain Users
+A00149,Okta User
+A00150,AP Clerk - Create Vendor
+A00151,File Share - Dept
+A00152,Okta User
+A00153,DeveloperAccess
+A00154,Member
+A00155,Domain Users
+A00156,Okta User
+A00157,DeveloperAccess
+A00158,Member
+A00158,Org Owner
+A00159,VPN Users
+A00160,Okta User
+A00161,Sales User
+A00162,File Share - Dept
+A00163,Okta User
+A00164,DeveloperAccess
+A00164,IAMFullAccess
+A00164,CloudTrail - Delete Trail
+A00165,Member
+A00165,Org Owner
+A00166,VPN Users
+A00167,Okta User
+A00168,AP Approver - Release Payment
+A00168,AP Clerk - Create Vendor
+A00169,Domain Users
+A00170,Okta User
+A00171,Report Builder
+A00172,File Share - Dept
+A00173,Okta User
+A00174,AR - Apply Payment
+A00175,File Share - Dept
+A00176,Okta User
+A00177,DeveloperAccess
+A00178,VPN Users
+A00179,Okta User
+A00180,File Share - Dept
+A00181,Okta User
+A00181,Okta Super Admin
+A00182,ReadOnlyAccess
+A00183,Member
+A00183,Org Owner
+A00184,Domain Users
+A00185,ReadOnlyAccess
+A00185,AdministratorAccess
+A00186,Sales User
+A00187,AP Clerk - Create Vendor
+A00188,AdministratorAccess
+A00189,Domain Admins
+A00190,Domain Users
+A00191,NetSuite Administrator

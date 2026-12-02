@@ -1,0 +1,20 @@
+name: ci
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ["3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: pip install -e ".[dev]"
+      - run: pytest -q
+      - run: >
+          access-review-auditor
+          --roster sample_data/hr_roster.csv --accounts sample_data/accounts.csv
+          --entitlements sample_data/entitlements.csv --policy sample_data/policy.toml
+          --as-of 2026-12-01
