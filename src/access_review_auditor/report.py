@@ -1,4 +1,5 @@
-"""Output writers: CSV, JSON, and a self-contained dark-mode HTML report."""
+# Writes findings.csv, findings.json and report.html. The HTML is one file with
+# inline CSS/JS so it can be emailed or dropped in an evidence folder as-is.
 from __future__ import annotations
 
 import csv

@@ -1,4 +1,6 @@
-"""Audit rules. Each rule yields Findings mapped to a NIST SP 800-53 Rev. 5 control."""
+# Each rule is just a generator that yields Findings. To add a check, write a
+# function with the same signature and add it to RULES at the bottom.
+# Control IDs are NIST SP 800-53 Rev. 5.
 from __future__ import annotations
 
 from collections import defaultdict
@@ -67,7 +69,7 @@ def dormant(ds: Dataset, as_of: date):
             continue
         p = ds.people.get(a.employee_id)
         if p and p.status == "terminated":
-            continue  # already covered by TERMINATED_USER_ACCESS
+            continue  # already reported as TERMINATED_USER_ACCESS, don't double count
         if a.last_login is None:
             detail, days = "Never logged in", None
         else:
@@ -132,6 +134,8 @@ def excessive_privilege(ds: Dataset, as_of: date):
 
 
 def sod_conflicts(ds: Dataset, as_of: date):
+    # Build person -> {entitlement: account} first so conflicts split across
+    # two different systems still get caught.
     held: dict[str, dict[str, Account]] = defaultdict(dict)
     for a in ds.accounts:
         if a.employee_id:
@@ -155,6 +159,7 @@ def sod_conflicts(ds: Dataset, as_of: date):
                 )
 
 
+# Order here doesn't affect output (findings get sorted), it's just roughly worst-first.
 RULES = [
     terminated_active, orphaned, privileged_no_mfa, sod_conflicts,
     shared_accounts, dormant, excessive_privilege, standard_no_mfa,
@@ -168,7 +173,8 @@ def run(ds: Dataset, as_of: date) -> list[Finding]:
 
 
 def risk_score(findings: list[Finding], n_accounts: int) -> int:
-    """0 (clean) to 100 (severe). Weighted findings per account, capped."""
+    # Rough number for trending between review cycles. The *25 is arbitrary;
+    # it just puts a "typical messy org" somewhere in the middle of the range.
     if not n_accounts:
         return 0
     raw = sum(SEVERITY_WEIGHT[f.severity] for f in findings) / n_accounts

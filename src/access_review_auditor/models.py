@@ -1,4 +1,4 @@
-"""Data model and CSV/TOML loading."""
+# Loading the three CSV exports + policy file into plain dataclasses.
 from __future__ import annotations
 
 import csv
@@ -58,6 +58,7 @@ class Dataset:
 
 
 def _rows(path: Path) -> list[dict]:
+    # utf-8-sig because Excel likes to save CSVs with a BOM, which breaks the first header name
     with path.open(newline="", encoding="utf-8-sig") as f:
         return [{k.strip(): (v or "").strip() for k, v in r.items()} for r in csv.DictReader(f)]
 
@@ -79,6 +80,7 @@ def load(roster: Path, accounts: Path, entitlements: Path, policy: Path | None) 
         for r in _rows(accounts)
     }
     for r in _rows(entitlements):
+        # entitlements for accounts missing from accounts.csv get dropped (stale export rows)
         if r["account_id"] in accts:
             accts[r["account_id"]].entitlements.append(r["entitlement"])
 
